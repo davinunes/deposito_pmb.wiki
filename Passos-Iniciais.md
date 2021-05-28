@@ -1,1 +1,3 @@
-Antes de começar, no menu configurações selecione a Administração correta e salve.
+Antes de começar a utilizar o sistema, acesse o menu configurações, selecione a Administração correta e salve
+
+
