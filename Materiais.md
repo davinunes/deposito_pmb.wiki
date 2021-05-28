@@ -1,1 +1,0 @@
-O formulário materiais tem a função de cadastrar materiais que foram criados no siscofis após a criação deste sistema
