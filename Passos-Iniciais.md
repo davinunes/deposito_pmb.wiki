@@ -1,6 +1,6 @@
 IMPORTANTE saber: o sistema é orientado a Administração. Portanto, todos os relatórios exibem somente os dados da administração configurada.
 
-Portanto, antes de começar a utilizar o sistema, acesse o menu configurações, selecione a Administração correta e salve
+Então, antes de começar a utilizar o sistema, acesse o menu configurações, selecione a Administração correta e salve
 ![Home](https://github.com/davinunes/deposito_pmb/blob/main/prints/formConf.jpeg?raw=true)
 
 Depois, cadastre os depósitos. Um depósito é um local físico onde o material está guardado. Caso a ADM tenha mais de um depósito, cadastre todos eles.
